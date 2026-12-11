@@ -48,7 +48,7 @@
   "homepage": "https://github.com/klaemo/lazy-fb#readme",
   "devDependencies": {
     "babel-preset-env": "1.6.1",
-    "jest": "22.0.4",
+    "jest": "30.5.2",
     "rollup": "0.53.0",
     "rollup-plugin-babel": "3.0.3",
     "rollup-plugin-uglify": "2.0.1"
